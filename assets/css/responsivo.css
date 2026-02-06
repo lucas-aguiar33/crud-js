@@ -1,0 +1,45 @@
+@media screen and (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+
+    .btn {
+        font-size: 0.75rem;
+        padding: 0.5rem 0.75rem;
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .input-group a.btn,
+    .input-group button.btn {
+        width: 100%;
+        margin-top: 0.5em;
+    }
+
+    .modal {
+        transform: translate(-50%, -50%);
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .wrapper {
+        padding: 1em 0.5em;
+    }
+
+    .table-client {
+        display: block;
+        overflow-x: auto;
+        width: 100%;
+    }
+
+    .table-client th, .table-client td {
+        white-space: nowrap;
+    }
+}
